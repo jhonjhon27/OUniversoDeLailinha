@@ -1,0 +1,23 @@
+O UNIVERSO DE LAILINHA — arquivos
+
+1. Abra index.html no navegador para visualizar.
+2. Edite textos diretamente no HTML (busque as frases que deseja trocar).
+3. Para substituir fotos, coloque seus arquivos na pasta fotos e use os nomes abaixo:
+   - foto-capa.jpg
+   - lailinha.jpg
+   - memoria-1.jpg
+   - memoria-2.jpg
+   - memoria-3.jpg
+   - revista.jpg
+   - terco.jpg
+   Recomendado: imagens JPG/PNG e nomes sem espaços ou acentos.
+4. Se quiser personalizar os bilhetes, edite os valores data-note nos botões .envelope dentro do HTML.
+5. O site usa Google Fonts quando está conectado à internet; se estiver offline, fontes alternativas são usadas.
+
+Estrutura:
+index.html
+style.css
+script.js
+fotos/ (adicione as imagens que quiser aqui)
+
+Dica: para publicar gratuitamente, você pode usar GitHub Pages ou Netlify, depois que personalizar.
